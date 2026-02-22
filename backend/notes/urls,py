@@ -1,0 +1,6 @@
+from django.urls import path
+from .views import NoteListCreate # Assuming this is your view name
+
+urlpatterns = [
+    path('notes/', NoteListCreate.as_view(), name='note-list'),
+]
